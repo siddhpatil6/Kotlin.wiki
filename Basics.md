@@ -6,7 +6,7 @@ var is variable, you can reassign value.
 val is constant, once value is assigned it can not be changed like final in java
 For example <br />
 `var name:String=null`<br />
-`val batch:String=null`<br /> // can not change once assigned
+`val batch:String=null` // can not change once assigned<br />
 `override fun onCreate(savedInstanceState: Bundle?) {`<br />
         `super.onCreate(savedInstanceState)`<br />
        `name="Siddhant"`<br />
