@@ -11,3 +11,12 @@ For example <br />
         `super.onCreate(savedInstanceState)`<br />
        `name="Siddhant"`<br />
 `}`<br />
+
+### **String Concatinate**
+now we can use string concatination with different way also<br />
+`var name="Siddhant"`<br />
+`println("My name is $name")`<br />
+
+for object - we can't directly print student.name value,it gives hash value of student<br />
+`var student=Student()`<br />
+`println("my name is ${student.name}")`<br />
