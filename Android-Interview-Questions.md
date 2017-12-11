@@ -76,3 +76,15 @@ Example:
 `//or`<br>
 `mRecyclerView.setLayoutManager(new GridLayoutManager(this, 2));`<br>
 Animates common list actions - Animations are decoupled and delegated to ItemAnimator.<br>
+
+**What is RecyclerView?**
+
+* The RecyclerView widget is a more advanced and flexible version of ListView.
+
+**Why RecyclerView?**
+
+* RecyclerView is a container for displaying large data sets that can be scrolled very efficiently by maintaining a limited number of views.
+
+**When you should use RecyclerView?**
+
+* You can use the RecyclerView widget when you have data collections whose elements changes at runtime based on user action or network events
