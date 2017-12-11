@@ -1,0 +1,78 @@
+**what is android?**
+* Open source OS
+* based on linux kernal-(not linux os)
+* NOT programming language
+
+**what is Intent?**
+* It is messaging object.
+* It uses when you want to pass **data** from one screen to another.
+
+<br>**Types -**
+1. Explicit
+   Where you have to specify target component.
+   ex. Intent i=new Intent(ActivityOne.this,ActivityTwo.class)
+2. Implicit-
+  where you dont have to specify target component,System specifies what action has to be done.
+    ex - Intent chooser=Intent.createChooser(send,title)
+
+**What is ANR?**<br>
+When the application tries to run a long operation on the main thread, but gets no response after a long time.
+
+**which are orientations?**
+* vertical
+* Horizontal
+
+**What is ADB(Android Debug Bridge)?**<br>
+It provides a connection between System and Emulator.
+
+**What Android Architecture Consist of?**
+* Android Architecture - Camera Calculator
+* Framework - Content Provider ,View System,Managers-(Activity,Location,Package,Notification)
+        
+* Libraries - 
+* Linux Kernal
+
+**Difference between Activity and Service?**<br>
+* Activity -Runs always on Foreground
+* Service -Runs on Background,Useful to run the long process.
+
+**what is Manifest File?**
+* Play important role in app
+* where we declare all permissions-location, internet.
+* declare all Services
+* declare all Activities
+
+**which api you worked on?**
+* Analytics
+* Cloud Messaging
+* Authentication
+* Realtime Database
+* Storage
+* Performance Monitoring
+* Remote Config
+* Test Lab
+* Sign in with Google
+* Maps
+* Places
+* cleverTap
+
+**Difference between ArrayAdapter and BaseAdapter.**
+* **BaseAdapter** as the name suggests, is a base class for all the adapters.
+* When you are extending the Base adapter class you need to implement all the methods like getCount(), getId() etc.
+* **ArrayAdapter** is a class which can work with array of data. You need to override only getview() method.
+* **ListAdapter** is a an interface implemented by concrete adapter classes.
+* BaseAdapter is an abstract class whereas ArrayAdapter and ListAdapter are the concrete classes.
+* ArrayAdapter and ListAdapter classes are developed since  in general we deal with the array data sets and list data sets.
+
+**Difference between RecyclerView and ListView?**<br>
+RecyclerView was created as a ListView improvement, so yes, you can create an attached list with ListView control, but using RecyclerView is easier as it<br>
+
+Reuses cells while scrolling up/down - this is possible with implementing View Holder in the listView adapter, but it was an optional thing, while in the RecycleView it's the default way of writing adapter.
+Decouples list from its container - so you can put list items easily at run time in the different containers (linearLayout, gridLayout) with setting LayoutManager.<br>
+Example:
+<br>
+`mRecyclerView = (RecyclerView) findViewById(R.id.my_recycler_view);`<br>
+`mRecyclerView.setLayoutManager(new LinearLayoutManager(this));`<br>
+`//or`<br>
+`mRecyclerView.setLayoutManager(new GridLayoutManager(this, 2));`<br>
+Animates common list actions - Animations are decoupled and delegated to ItemAnimator.<br>
