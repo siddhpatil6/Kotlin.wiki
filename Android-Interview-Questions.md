@@ -87,4 +87,18 @@ Animates common list actions - Animations are decoupled and delegated to ItemAni
 
 **When you should use RecyclerView?**
 
-* You can use the RecyclerView widget when you have data collections whose elements changes at runtime based on user action or network events
+* You can use the RecyclerView widget when you have data collections whose elements changes at runtime based on user action or network events<br>
+
+**new extended functionalities available in RecyclerView that are not directly supported by ListView as following**:<br>
+
+* Direct horizontal scrolling is not supported in ListView. Whereas in RecyclerView you can easily implement horizontal and vertical scrolling.<br>
+* ListView supports only simple linear list view with vertical scrolling. Whereas RecyclerView supports three types of lists using RecyclerView.LayoutManager. 1) StaggeredGridLayoutManager 2) GridLayoutManager, 3) LinearLayoutManager. I will give you brief introduction about all these 3 lists later.<br>
+* ListView gives you an option to add divider using dividerHeight parameter whereas RecyclerView enable you to customize divider (spacing) between two element<br>
+
+**Name 4 ways Android allows you to store data?**
+ Any of the following 5 possible options are acceptable:
+1.SharedPreferences
+2.Internal Storage
+3.External Storage
+4.SQLite Database
+5.Network connection
