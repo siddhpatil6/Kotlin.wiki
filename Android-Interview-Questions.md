@@ -95,10 +95,37 @@ Animates common list actions - Animations are decoupled and delegated to ItemAni
 * ListView supports only simple linear list view with vertical scrolling. Whereas RecyclerView supports three types of lists using RecyclerView.LayoutManager. 1) StaggeredGridLayoutManager 2) GridLayoutManager, 3) LinearLayoutManager. I will give you brief introduction about all these 3 lists later.<br>
 * ListView gives you an option to add divider using dividerHeight parameter whereas RecyclerView enable you to customize divider (spacing) between two element<br>
 
-**Name 4 ways Android allows you to store data?**
+**Name 4 ways Android allows you to store data?** <br>
  Any of the following 5 possible options are acceptable:
-1.SharedPreferences
-2.Internal Storage
-3.External Storage
-4.SQLite Database
-5.Network connection
+* SharedPreferences
+* Internal Storage
+* External Storage
+* SQLite Database
+* Network connection
+
+**What items or folders are important in every Android project?**<br>
+Answer: The developer should name at least 4 of these 6 items below, as these are essential within each Android project:
+* AndroidManifest.xml
+* build.xml
+* bin/
+* src/
+* res/
+* assets/
+
+**What are containers?**<br>
+Containers hold objects and widgets together, depending on which items are needed and in what arrangement they need to be in. Containers may hold labels, fields, buttons, or even child containers, as examples.
+
+**What is AIDL?**
+
+**What information do you need before you begin coding an Android app for a client?**
+You want to find out that this person will seek to truly understand what you are trying to accomplish with your app, and the functionality. The following items are good to hear:
+
+* Objective statement or purpose of the app for the app publisher
+* Description of the target audience or user demographics
+* Any existing apps that it might be similar to
+* Wireframes
+* Artwork; The best developers will say they require the artwork to be completed before development. This avoids delays, and helps the developer understand the look, feel and branding you are trying to achieve .
+
+What is Service?
+What is BroadCast Reciever?
+What is Content Provider?
