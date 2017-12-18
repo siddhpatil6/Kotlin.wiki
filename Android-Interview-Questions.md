@@ -126,6 +126,33 @@ You want to find out that this person will seek to truly understand what you are
 * Wireframes
 * Artwork; The best developers will say they require the artwork to be completed before development. This avoids delays, and helps the developer understand the look, feel and branding you are trying to achieve .
 
-What is Service?
+**What is Service?**
+* A service is a component which runs in the background without direct interaction with the user
+* service has no user interface, it is not bound to the lifecycle of an activity.
+* Services are used for repetitive and potentially long running operations, i.e., Internet downloads, checking for new data, data processing, updating content providers and the like.
+**States of Services?**
+1. Started-
+A service is started when an application component, such as an activity, starts it by calling startService(). Once started, a service can run in the background indefinitely, even if the component that started it is destroyed.
+2. Bound-
+A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, get results, and even do so across processes with interprocess communication (IPC).
+
+
+**Differenet Type of Services?**
+These are the three different types of services:
+1. Foreground
+A foreground service performs some operation that is noticeable to the user. For example, an audio app would use a foreground service to play an audio track. Foreground services must display a status bar icon. Foreground services continue running even when the user isn't interacting with the app.
+2. Background
+A background service performs an operation that isn't directly noticed by the user. For example, if an app used a service to compact its storage, that would usually be a background service.
+Note: If your app targets API level 26 or higher, the system imposes restrictions on running background services when the app itself is not in the foreground. In most cases like this, your app should use a scheduled job instead.
+
+3. Bound
+A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, receive results, and even do so across processes with interprocess communication (IPC). A bound service runs only as long as another application component is bound to it. Multiple components can bind to the service at once, but when all of them unbind, the service is destroyed
+
 What is BroadCast Reciever?
 What is Content Provider?
+Android OS Marshmellow and Naughat Changes?
+Activity And Fragment LifeCycle?
+Service vs AsyncTask?
+How to avoid memory leak?
+Security Practices in android?
+
