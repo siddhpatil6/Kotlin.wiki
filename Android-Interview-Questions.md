@@ -150,8 +150,41 @@ A service is bound when an application component binds to it by calling bindServ
 
 **LifeCycle Of Service?**<br>
 ![](https://www.tutorialspoint.com/android/images/services.jpg)<br>
-What is BroadCast Reciever?
-What is Content Provider?
+
+**What is BroadCast Reciever?**
+* Broadcast Receivers simply respond to broadcast messages from other applications or from the system itself. These messages are sometime called events or intents
+**to make BroadcastReceiver works for the system broadcasted intents** −
+* Creating the Broadcast Receiver.
+* Registering Broadcast Receiver
+
+**Creating the Broadcast Receiver**
+* A broadcast receiver is implemented as a subclass of BroadcastReceiver class and overriding the onReceive() method where each message is received as a Intent object parameter.
+
+`public class MyReceiver extends BroadcastReceiver 
+ {`<br>
+   `@Override`<br>
+   `public void onReceive(Context context, Intent intent) {`<br>
+      `Toast.makeText(context, "Intent Detected.", Toast.LENGTH_LONG).show();`<br>
+   `}`<br>
+`}`<br>
+**Registering Broadcast Receiver**<br>
+An application listens for specific broadcast intents by registering a broadcast receiver in AndroidManifest.xml file.<br>
+`<application`
+   `android:icon="@drawable/ic_launcher"`
+   `android:label="@string/app_name"`
+   `android:theme="@style/AppTheme" >`
+   `<receiver android:name="MyReceiver">`
+   
+      `<intent-filter>`
+         `<action android:name="android.intent.action.BOOT_COMPLETED">`
+         `</action>`
+      `</intent-filter>`
+   
+   `</receiver>`
+`</application>`<br>
+
+What is Content Provider?<br>
+
 Android OS Marshmellow and Naughat Changes?
 Activity And Fragment LifeCycle?
 Service vs AsyncTask?
