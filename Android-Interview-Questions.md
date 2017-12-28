@@ -332,7 +332,7 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 * SQLite is an Open Source database. SQLite supports standard relational database features like SQL syntax, transactions and prepared statements. The database requires limited memory at runtime (approx. 250 KByte).<br>
 
 **Methods -**
-**onCreate(SQLiteDatabase db)**-
+**onCreate(SQLiteDatabase db)**-<br>
 * called only once when database is created for the first time
 **onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) -**
 * called when database needs to be upgraded.
