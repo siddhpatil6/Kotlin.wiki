@@ -3,6 +3,9 @@
 * based on linux kernal-(not linux os)
 * NOT programming language
 
+**what can we use for SQLite Security?**<br>
+* SQLCipher
+
 **what is Intent?**
 * It is messaging object.
 * It uses when you want to pass **data** from one screen to another.
@@ -363,6 +366,24 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 
 
 **What is Proguard?**<br>
+* **Shrink Your Code and Resources**<br>
+detects and removes unused classes, fields, methods, and attributes from your packaged app, including those from included code libraries (making it a valuable tool for working around the 64k reference limit). ProGuard also optimizes the bytecode, removes unused code instructions, and obfuscates the remaining classes, fields, and methods with short names.<br>
+* **Shrink Your Code**<br>
+* add minifyEnabled true to the appropriate build type in your build.gradle file.
+* enable code shrinking on your final APK used for testing, because it might introduce bugs if you do not sufficiently customize which code to keep.<br>
+
+**ProGuard outputs the following files:**<br>
+**dump.txt**<br>
+Describes the internal structure of all the class files in the APK.<br>
+**mapping.txt**<br>
+Provides a translation between the original and obfuscated class, method, and field names.<br>
+**seeds.txt**<br>
+Lists the classes and members that were not obfuscated.<br>
+**usage.txt**><br>
+Lists the code that was removed from the APK.<br>
+These files are saved at <module-name>/build/outputs/mapping/release/.<br>
+
+
 
 **Security Practices in android?**<br>
 * IMPLEMENT A GOOD MOBILE ENCRYPTION POLICY
