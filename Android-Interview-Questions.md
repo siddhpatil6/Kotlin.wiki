@@ -406,3 +406,36 @@ These files are saved at <module-name>/build/outputs/mapping/release/.<br>
 
 **What is AIDL?**
 * AIDL (Android Interface Definition Language) is similar to other IDLs you might have worked with. It allows you to define the programming interface that both the client and service agree upon in order to communicate with each other using interprocess communication (IPC). On Android, one process cannot normally access the memory of another process. So to talk, they need to decompose their objects into primitives that the operating system can understand, and marshall the objects across that boundary for you. The code to do that marshalling is tedious to write, so Android handles it for you with AIDL.
+
+**AsyncTask?**
+When an asynchronous task is executed, the task goes through 4 steps:
+`class AsyncTaskExample extends AsyncTask<Void, Integer, String> {`<br>
+    
+    `private  final String TAG = AsyncTaskExample.class.getName();`<br>
+    `protected void onPreExecute(){`<br>
+        `Log.d(TAG, "On preExceute...");`<br>
+    `}`<br>
+    
+    `protected String doInBackground(Void...arg0) {`<br>
+        <br>
+        `Log.d(TAG, "On doInBackground...");`<br>
+        
+        `for(int i = 0; i<5; i++){`<br>
+            `Integer in = new Integer(i);`<br>
+            `publishProgress(i);`<br>
+        `}`<br>
+        
+        `return "You are at PostExecute";}`<br>
+    <br>
+    `protected void onProgressUpdate(Integer...a){`<br>
+        `Log.d(TAG,"You are in progress update ... " + a[0]);`<br>
+    `}`<br>
+    <br>
+    `protected void onPostExecute(String result) {`<br>
+        `Log.d(TAG,result); `<br>
+    `}`<br>
+`}`<br>
+* **onPreExecute()**, invoked on the UI thread before the task is executed. This step is normally used to setup the task, for instance by showing a progress bar in the user interface.
+* **doInBackground(Params...)**, invoked on the background thread immediately after onPreExecute() finishes executing. This step is used to perform background computation that can take a long time. The parameters of the asynchronous task are passed to this step. The result of the computation must be returned by this step and will be passed back to the last step. This step can also use publishProgress(Progress...) to publish one or more units of progress. These values are published on the UI thread, in the onProgressUpdate(Progress...) step.
+* **onProgressUpdate(Progress...)**, invoked on the UI thread after a call to publishProgress(Progress...). The timing of the execution is undefined. This method is used to display any form of progress in the user interface while the background computation is still executing. For instance, it can be used to animate a progress bar or show logs in a text field.
+* **onPostExecute(Result)**, invoked on the UI thread after the background computation finishes. The result of the background computation is passed to this step as a parameter.
