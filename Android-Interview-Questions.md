@@ -148,6 +148,11 @@ Note: If your app targets API level 26 or higher, the system imposes restriction
 **3. Bound** <br>
 A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, receive results, and even do so across processes with interprocess communication (IPC). A bound service runs only as long as another application component is bound to it. Multiple components can bind to the service at once, but when all of them unbind, the service is destroyed<br>
 
+How to start service after reboot device in Android?
+You can use broadcast receiver to restart service,
+`<action android:name="android.intent.action.BOOT_COMPLETED" />`
+BOOT_COMPLETED event we can use to identify system is booted which calls broadcast receiver and broadcast receiver will startservice again.
+
 **LifeCycle Of Service?**<br>
 ![](https://www.tutorialspoint.com/android/images/services.jpg)<br>
 
@@ -182,12 +187,164 @@ An application listens for specific broadcast intents by registering a broadcast
    
    `</receiver>`
 `</application>`<br>
+**Few More Questions on BroadCast Reciever?**<br>
+http://skillgun.com/android/receivers/interview-questions-and-answers/paper/30<br>
 
-What is Content Provider?<br>
+**What is Content Provider?**<br>
+* A content provider component supplies data from one application to others on request. Such requests are handled by the methods of the ContentResolver class. 
+* A content provider can use different ways to store its data and the data can be stored in a database, in files, or even over a network.<br>
+![](https://www.tutorialspoint.com/android/images/content.jpg)
 
-Android OS Marshmellow and Naughat Changes?
-Activity And Fragment LifeCycle?
-Service vs AsyncTask?
-How to avoid memory leak?
-Security Practices in android?
+**onCreate()** This method is called when the provider is started.
 
+**query()** This method receives a request from a client. The result is returned as a Cursor object.
+
+**insert()** This method inserts a new record into the content provider.
+
+**delete()** This method deletes an existing record from the content provider.
+
+**update()** This method updates an existing record from the content provider.
+
+**getType()** This method returns the MIME type of the data at the given URI.
+
+**Android OS  Naughat Changes?**
+https://www.androidauthority.com/android-7-0-features-673002/
+* Multi-window Support
+* Notification Bar Toggles
+* Notifications: redesigned, bundled and Quick Reply-able
+* Notification prioritization
+* Customizable Quick Settings
+* Doze Mode on the Go
+* Multi-language support, emoji and app links
+* New Settings menu - The essential information contained in each Settings section is now displayed on the main page.
+* Do Not Disturb
+* Data Saver - Data Saver denies internet access to background apps when you're connected to cellular data.
+* Seamless updates
+* File-based encryption
+* Emergency info <br>
+
+**What are the new features of oreo?**<br>
+https://www.android.com/versions/oreo-8-0/<br>
+**AutoFill:**<br>
+With your permission, AutoFill remembers your logins to get you into your favourite apps at supersonic speed.
+**Picture-in-picture:**<br>
+Allows you to see two apps at once. It's like having super strength and laser vision.<br>
+**Dive into more apps with fewer taps**<br>
+* Notification dots:<br>
+Press the notification dots to quickly see what's new, and easily clear them by swiping away.<br>
+
+* Android Instant Apps:<br>
+Teleport directly into new apps straight from your browser, no installation needed.<br>
+
+
+Activity LifeCycle?<br>
+![](https://developer.android.com/guide/components/images/activity_lifecycle.png)<br>
+   ** What is the difference between Activity and AppCompatActivity?**
+* AppCompatActivity provides native ActionBar support that is consistent across the application. Also it provides backward compatibility for other material design components till SDK version 7(ActionBar was natively available since SDK 11). Extending an Activity doesn’t provide any of these.<br>
+
+**Activity, AppCompatActivity, FragmentActivity and ActionBarActivity. How are they related?**<br>
+* Activity is the base class. FragmentActivity extends Activity. AppCompatActivity extends FragmentActivity. ActionBarActivity extends AppCompatActivity.
+* FragmentActivity is used for fragments.
+* Since the build version 22.1.0 of the support library, ActionBarActivity is deprecated. It was the base class of appcompat-v7.
+* At present, AppCompatActivity is the base class of the support library. It has come up with many new features like ToolBar, tinted widgets, material design color pallets etc.
+
+**Describe the structure of Android Support Library?**
+* Android Support Library is not just a single library. It’s a collection of libraries that have different naming conventions and usages. On a higher level, it’s divided into three types;
+
+* **Compatibility Libraries**: These focus on back porting features so that older frameworks can take advantage of newer releases. The major libraries include v4 and v7-appcompat. v4 includes classes like DrawerLayout and ViewPager while appcompat-v7 provides classes for support ActionBar and ToolBar.
+* **Component Libraries**: These include libraries of certain modules that don’t depend on other support library dependencies. They can be easily added or removed. Examples include v7-recyclerview and v7-cardview.
+* **Miscellaneous libraries**: The Android support libraries consists of few other libraries such as v8 which provides support for RenderScript, annotations for supporting annotations like @NonNull.
+
+**Mention two ways to clear the back stack of Activities when a new Activity is called using intent.**
+
+* The first approach is to use a FLAG_ACTIVITY_CLEAR_TOP flag.
+`Intent intent= new Intent(ActivityA.this, ActivityB.class);`<br>
+`intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);`<br>
+`startActivity(intent);`<br>
+`finish();`<br>
+
+* The second way is by using FLAG_ACTIVITY_CLEAR_TASK and FLAG_ACTIVITY_NEW_TASK in conjunction.
+`Intent intent= new Intent(ActivityA.this, ActivityB.class);`<br>
+`intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);`<br>
+`startActivity(intent);`<br>
+
+**difference between FLAG_ACTIVITY_CLEAR_TASK and FLAG_ACTIVITY_CLEAR_TOP?**
+FLAG_ACTIVITY_CLEAR_TASK is used to clear all the activities from the task including any existing instances of the class invoked. The Activity launched by intent becomes the new root of the otherwise empty task list. This flag has to be used in conjunction with FLAG_ ACTIVITY_NEW_TASK.<br>
+
+FLAG_ACTIVITY_CLEAR_TOP on the other hand, if set and if an old instance of this Activity exists in the task list then barring that all the other activities are removed and that old activity becomes the root of the task list. Else if there’s no instance of that activity then a new instance of it is made the root of the task list. Using FLAG_ACTIVITY_NEW_TASK in conjunction is a good practice, though not necessary.<br>
+
+**How do you disable onBackPressed()?**<br>
+`The onBackPressed() method is defined as shown below:`
+    `@Override`<br>
+    `public void onBackPressed() {`<br>
+        `super.onBackPressed();`<br>
+    `}` <br>
+* To disable the back button and preventing it from destroying the current activity and going back we have to remove the line super.onBackPressed();<br>
+
+**Fragment LifeCycle?**<br>
+![](https://developer.android.com/images/fragment_lifecycle.png)<br>
+
+**getFragmentManager()**
+* Return the FragmentManager for interacting with fragments associated with this activity.
+
+* **FragmentManager** which is used to create transactions for adding, removing or replacing fragments.
+
+**`fragmentManager.beginTransaction();`**<br>
+* Start a series of edit operations on the Fragments associated with this FragmentManager.
+
+* The FragmentTransaction object which will be used.
+* fragmentTransaction.replace(R.id.fragment_container, mFeedFragment);
+* Replaces the current fragment with the mFeedFragment on the layout with the id: R.id.fragment_container
+
+ **`fragmentTransaction.addToBackStack(null);`** <br>
+ Add this transaction to the back stack. This means that the transaction will be remembered after it is committed, and will reverse its operation when later popped off the stack.
+
+Useful for the return button usage so the transaction can be rolled back. The parameter name:
+
+Is an optional name for this back stack state, or null.
+
+**Types of Fragments?**
+Basically fragments are divided as three stages as shown below.<br>
+
+* **Single frame fragments** − Single frame fragments are using for hand hold devices like mobiles, here we can show only one fragment as a view.<br>
+
+* **List fragments** − fragments having special list view is called as list fragment <br>
+
+* **Fragments transaction** − Using with fragment transaction. we can move one fragment to another fragment.<br>
+
+
+**Difference between add and replace?**
+* replace removes the existing fragment and adds a new fragment.
+
+* add retains the existing fragments and adds a new fragment that means existing fragment will be active and they wont be in 'paused' state hence when a back button is pressed onCreateView() is not called for the existing fragment(the fragment which was there before new fragment was added).
+
+**why to use replace?**
+* Replace is the first removal of the same id all the fragments, and then add the current fragment.
+* multi-layer is certainly more than a layer of waste, so it is recommended to use replace
+
+Service vs AsyncTask?<br>
+http://vardhan-justlikethat.blogspot.in/2013/11/android-comparision-chart-asynctask-vs.html
+
+**How to avoid memory leak?**<br>
+https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
+
+**What is SQLite and Methods?**<br>
+* SQLite is an Open Source database. SQLite supports standard relational database features like SQL syntax, transactions and prepared statements. The database requires limited memory at runtime (approx. 250 KByte).<br>
+
+* SQLite supports the following data types:<br>
+
+* TEXT(similar to String in Java)
+
+* INTEGER(similar to long in Java)
+
+* REAL (similar to double in Java)
+
+**What is Proguard?**<br>
+
+**Security Practices in android?**<br>
+* IMPLEMENT A GOOD MOBILE ENCRYPTION POLICY
+* HAVE A SOLID API SECURITY STRATEGY - Use SSL,Pinned Certificate
+* PUT IDENTIFICATION, AUTHENTICATION, AND AUTHORIZATION MEASURES IN PLACE.
+* App Data Access Permission
+* Password security
+* Use Proguard - Obfuscation
