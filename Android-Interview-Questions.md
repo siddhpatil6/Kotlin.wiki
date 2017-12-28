@@ -331,6 +331,28 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 **What is SQLite and Methods?**<br>
 * SQLite is an Open Source database. SQLite supports standard relational database features like SQL syntax, transactions and prepared statements. The database requires limited memory at runtime (approx. 250 KByte).<br>
 
+**Methods -**
+**onCreate(SQLiteDatabase db)**-
+* called only once when database is created for the first time
+**onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) -**
+* called when database needs to be upgraded.
+
+**How to Use Cursor?**<br>
+`public Contact getContact(int id) {`<br>
+    `SQLiteDatabase db = this.getReadableDatabase();`<br>
+ 
+    `Cursor cursor = db.query(TABLE_CONTACTS, new String[] { KEY_ID,`<br>
+            `KEY_NAME, KEY_PH_NO }, KEY_ID + "=?",`<br>
+            `new String[] { String.valueOf(id) }, null, null, null, null);`<br>
+    `if (cursor != null)`<br>
+        `cursor.moveToFirst();`<br>
+ 
+    `Contact contact = new Contact(Integer.parseInt(cursor.getString(0)),`<br>
+            `cursor.getString(1), cursor.getString(2));`<br>
+    `// return contact`<br>
+    `return contact;`<br>
+`}`<br>
+
 * SQLite supports the following data types:<br>
 
 * TEXT(similar to String in Java)
@@ -338,6 +360,7 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 * INTEGER(similar to long in Java)
 
 * REAL (similar to double in Java)
+
 
 **What is Proguard?**<br>
 
