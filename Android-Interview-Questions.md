@@ -366,6 +366,14 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 
 
 **What is Proguard?**<br>
+* Proguard is free Java class file shrinker, optimizer, obfuscator, and preverifier. It detects and removes unused classes, fields, methods, and attributes. It optimizes bytecode and removes unused instructions. It renames the remaining classes, fields, and methods using short meaningless names.
+
+* Shrinking – detects and removes unused classes, fields, methods, and attributes.
+
+* Optimization – analyzes and optimizes the bytecode of the methods.
+
+* Obfuscation – renames the remaining classes, fields, and methods using short meaningless names.
+
 * **Shrink Your Code and Resources**<br>
 detects and removes unused classes, fields, methods, and attributes from your packaged app, including those from included code libraries (making it a valuable tool for working around the 64k reference limit). ProGuard also optimizes the bytecode, removes unused code instructions, and obfuscates the remaining classes, fields, and methods with short names.<br>
 * **Shrink Your Code**<br>
