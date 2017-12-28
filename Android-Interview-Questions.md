@@ -383,7 +383,10 @@ Lists the classes and members that were not obfuscated.<br>
 Lists the code that was removed from the APK.<br>
 These files are saved at <module-name>/build/outputs/mapping/release/.<br>
 
+**Why to Use keep in proguard?**
+* To fix errors and force ProGuard to keep certain code, add a -keep line in the ProGuard configuration file. For example:
 
+`-keep public class MyClass`<br>
 
 **Security Practices in android?**<br>
 * IMPLEMENT A GOOD MOBILE ENCRYPTION POLICY
