@@ -446,3 +446,4 @@ Navigation Drawer
 TextInputLayout
 Snackbar
 Floation Action Button
+SlidingTabLayout
