@@ -441,9 +441,13 @@ When an asynchronous task is executed, the task goes through 4 steps:
 * **onPostExecute(Result)**, invoked on the UI thread after the background computation finishes. The result of the background computation is passed to this step as a parameter.
 
 **which material Design you used?**
-RecyclerView
-Navigation Drawer
-TextInputLayout
-Snackbar
-Floation Action Button
-SlidingTabLayout
+* RecyclerView
+* Navigation Drawer
+* TextInputLayout
+* Snackbar
+* Floation Action Button
+* SlidingTabLayout<br>
+
+
+**Differennce between Thread and asyncTask?**<br>
+When you use a Thread, you have to update the result on the main thread using the runOnUiThread() method, while an AsyncTask has the onPostExecute() method which automatically executes on the main thread after doInBackground() returns.<br>
