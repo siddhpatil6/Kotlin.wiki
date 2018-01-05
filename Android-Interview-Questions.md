@@ -327,8 +327,11 @@ Basically fragments are divided as three stages as shown below.<br>
 * Replace is the first removal of the same id all the fragments, and then add the current fragment.
 * multi-layer is certainly more than a layer of waste, so it is recommended to use replace
 
-Service vs AsyncTask?<br>
-http://vardhan-justlikethat.blogspot.in/2013/11/android-comparision-chart-asynctask-vs.html
+**Service vs AsyncTask?**<br>
+* http://vardhan-justlikethat.blogspot.in/2013/11/android-comparision-chart-asynctask-vs.html
+
+**Difference Between Service,Thread,IntentService,AsyncTask?** <br>
+* http://techtej.blogspot.in/2011/03/android-thread-constructspart-4.html
 
 **How to avoid memory leak?**<br>
 https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
@@ -365,6 +368,11 @@ https://mindorks.com/blog/detecting-and-fixing-memory-leaks-in-android<br>
 * INTEGER(similar to long in Java)
 
 * REAL (similar to double in Java)
+
+**When to use dependancies?** <br>
+* In Android Studio, dependencies allows us to include external library or local jar files or other library modules in our Android project.<br>
+
+add Dependancies -
 
 
 **What is Proguard?**<br>
