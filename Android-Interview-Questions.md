@@ -139,6 +139,8 @@ A service is started when an application component, such as an activity, starts 
 2. Bound-
 A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, get results, and even do so across processes with interprocess communication (IPC).<br>
 
+**Difference between Service and IntentService?** <br>
+* https://stackoverflow.com/questions/15524280/service-vs-intentservice<br>
 
 **Differenet Type of Services?**<br>
 These are the three different types of services:<br>
