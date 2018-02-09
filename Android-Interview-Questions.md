@@ -462,5 +462,5 @@ When an asynchronous task is executed, the task goes through 4 steps:
 **Differennce between Thread and asyncTask?**<br>
 When you use a Thread, you have to update the result on the main thread using the runOnUiThread() method, while an AsyncTask has the onPostExecute() method which automatically executes on the main thread after doInBackground() returns.<br>
 
-** What is handler and why Handler?**<br>
+**What is handler and why Handler?**<br>
 https://medium.com/@ankit.sinhal/handler-in-android-d138c1f4980e<br>
