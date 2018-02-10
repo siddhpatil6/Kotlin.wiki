@@ -484,3 +484,5 @@ Here is how you use these methods.
         theWord = savedInstanceState.getString("theWord"); // Restoring theWord
         fiveDefns = savedInstanceState.getStringArrayList("fiveDefns"); //Restoring fiveDefns
     }
+What is differene between throw and throws?
+https://www.javatpoint.com/difference-between-throw-and-throws-in-java
