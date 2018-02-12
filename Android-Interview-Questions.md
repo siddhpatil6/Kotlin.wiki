@@ -1,4 +1,41 @@
-**what is android?**
+# What is handler and why Handler?<br>
+https://medium.com/@ankit.sinhal/handler-in-android-d138c1f4980e<br>
+
+# How to handle screen rotation?
+When you rotate your device, your present activity gets completely destroyed, ie goes through 
+* onSaveInstanceState() 
+* onPause() 
+* onStop() 
+* onDestroy() 
+and a new activity is created completely which goes through 
+* onCreate() 
+* onStart()
+* onRestoreInstanceState() <br>
+The Two Methods in the bold, onSaveInstanceState() saves the instance of the present activity which is going to be destroyed. onRestoreInstanceState This method restores the saved state of the previous activity. This way you don't lose your previous state of the app.<br>
+Here is how you use these methods.<br>
+`@Override  `
+    `public void onSaveInstanceState(Bundle outState, PersistableBundle outPersistentState) {`
+        `super.onSaveInstanceState(outState, outPersistentState);`
+
+        `outState.putString("theWord", theWord); // Saving the Variable theWord`
+        `outState.putStringArrayList("fiveDefns", fiveDefns); // Saving the ArrayList fiveDefns`
+    `} `
+
+    `@Override`
+    `public void onRestoreInstanceState(Bundle savedInstanceState, PersistableBundle persistentState) {`
+        `super.onRestoreInstanceState(savedInstanceState, persistentState);`
+
+        `theWord = savedInstanceState.getString("theWord"); // Restoring theWord`
+        `fiveDefns = savedInstanceState.getStringArrayList("fiveDefns"); //Restoring fiveDefns`
+    `}`<br>
+
+# What is differene between throw and throws?<br>
+https://www.javatpoint.com/difference-between-throw-and-throws-in-java<br>
+
+# How to upgrade database without loosing data?<br>
+https://thebhwgroup.com/blog/how-android-sqlite-onupgrade<br>
+
+**what is android?**<br>
 * Open source OS
 * based on linux kernal-(not linux os)
 * NOT programming language
@@ -462,27 +499,3 @@ When an asynchronous task is executed, the task goes through 4 steps:
 **Differennce between Thread and asyncTask?**<br>
 When you use a Thread, you have to update the result on the main thread using the runOnUiThread() method, while an AsyncTask has the onPostExecute() method which automatically executes on the main thread after doInBackground() returns.<br>
 
-**What is handler and why Handler?**<br>
-https://medium.com/@ankit.sinhal/handler-in-android-d138c1f4980e<br>
-
-How to handle screen rotation?
-When you rotate your device, your present activity gets completely destroyed, ie goes through onSaveInstanceState() onPause() onStop() onDestroy() and a new activity is created completely which goes through onCreate() onStart()onRestoreInstanceState.
-The Two Methods in the bold, onSaveInstanceState() saves the instance of the present activity which is going to be destroyed. onRestoreInstanceState This method restores the saved state of the previous activity. This way you don't lose your previous state of the app.
-Here is how you use these methods.
-@Override  
-    public void onSaveInstanceState(Bundle outState, PersistableBundle outPersistentState) {
-        super.onSaveInstanceState(outState, outPersistentState);
-
-        outState.putString("theWord", theWord); // Saving the Variable theWord
-        outState.putStringArrayList("fiveDefns", fiveDefns); // Saving the ArrayList fiveDefns
-    } 
-
-    @Override
-    public void onRestoreInstanceState(Bundle savedInstanceState, PersistableBundle persistentState) {
-        super.onRestoreInstanceState(savedInstanceState, persistentState);
-
-        theWord = savedInstanceState.getString("theWord"); // Restoring theWord
-        fiveDefns = savedInstanceState.getStringArrayList("fiveDefns"); //Restoring fiveDefns
-    }
-What is differene between throw and throws?
-https://www.javatpoint.com/difference-between-throw-and-throws-in-java
