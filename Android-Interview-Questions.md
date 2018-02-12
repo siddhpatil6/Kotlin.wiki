@@ -1,3 +1,6 @@
+# What is START_STICKY and START_NOT_STICKY Service?
+* Both codes are only relevant when the phone runs out of memory and kills the service before it finishes executing.  START_STICKY tells the OS to recreate the service after it has enough memory and call onStartCommand() again with a null intent. START_NOT_STICKY tells the OS to not bother recreating the service again. There is also a third code START_REDELIVER_INTENT that tells the OS to recreate the service and redeliver the same intent to onStartCommand().
+
 # What is handler and why Handler?<br>
 https://medium.com/@ankit.sinhal/handler-in-android-d138c1f4980e<br>
 
