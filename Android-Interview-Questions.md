@@ -1,3 +1,5 @@
+#Service Example<br>
+https://www.simplifiedcoding.net/android-service-example/
 # What is DDMS and what can it do?
 
 * DDMS is short for Dalvik Debug Monitor Server. It ships natively with Android and contains a number of useful debugging features including: location data spoofing, port-forwarding, network traffic tracking, incoming call/SMS spoofing, thread and heap information, screen capture, and the ability to simulate network state, speed, and latenc
