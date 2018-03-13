@@ -7,7 +7,7 @@ https://www.simplifiedcoding.net/android-service-example/
 # how to make different layout for potrait and landscape?<br>
 https://stackoverflow.com/questions/4858026/android-alternate-layout-xml-for-landscape-mode
 
-# how to not to loose date when we move from potrait to landscape mode layout?
+# how to not to loose data when we move from potrait to landscape mode layout?
 https://stackoverflow.com/questions/10126845/handle-screen-rotation-without-losing-data-android
 
 # What is START_STICKY and START_NOT_STICKY Service?
