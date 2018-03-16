@@ -1,5 +1,11 @@
 # Service Example<br>
 https://www.simplifiedcoding.net/android-service-example/
+# what is ServiceConnection and why to use?
+**ServiceConnection**
+android.content.ServiceConnection is an interface which is used to monitor the state of service. We need to override following methods. <br>
+onServiceConnected(ComponentName name, IBinder service) : This is called when service is connected to the application. <br>
+onServiceDisconnected(ComponentName name) : This is called when service is disconnected.<br>
+
 # What is DDMS and what can it do?
 
 * DDMS is short for Dalvik Debug Monitor Server. It ships natively with Android and contains a number of useful debugging features including: location data spoofing, port-forwarding, network traffic tracking, incoming call/SMS spoofing, thread and heap information, screen capture, and the ability to simulate network state, speed, and latenc
