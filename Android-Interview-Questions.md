@@ -56,7 +56,7 @@ https://www.javatpoint.com/difference-between-throw-and-throws-in-java<br>
 # How to upgrade database without loosing data?<br>
 https://thebhwgroup.com/blog/how-android-sqlite-onupgrade<br>
 
-**what is android?**<br>
+# what is android?
 * Open source OS
 * based on linux kernal-(not linux os)
 * NOT programming language
@@ -93,17 +93,17 @@ It provides a connection between System and Emulator.
 * Libraries - 
 * Linux Kernal
 
-**Difference between Activity and Service?**<br>
+# Difference between Activity and Service?
 * Activity -Runs always on Foreground
 * Service -Runs on Background,Useful to run the long process.
 
-**what is Manifest File?**
+# what is Manifest File?
 * Play important role in app
 * where we declare all permissions-location, internet.
 * declare all Services
 * declare all Activities
 
-**which api you worked on?**
+# which api you worked on?
 * Analytics
 * Cloud Messaging
 * Authentication
@@ -117,7 +117,7 @@ It provides a connection between System and Emulator.
 * Places
 * cleverTap
 
-**Difference between ArrayAdapter and BaseAdapter.**
+# Difference between ArrayAdapter and BaseAdapter.
 * **BaseAdapter** as the name suggests, is a base class for all the adapters.
 * When you are extending the Base adapter class you need to implement all the methods like getCount(), getId() etc.
 * **ArrayAdapter** is a class which can work with array of data. You need to override only getview() method.
@@ -125,7 +125,7 @@ It provides a connection between System and Emulator.
 * BaseAdapter is an abstract class whereas ArrayAdapter and ListAdapter are the concrete classes.
 * ArrayAdapter and ListAdapter classes are developed since  in general we deal with the array data sets and list data sets.
 
-**Difference between RecyclerView and ListView?**<br>
+# Difference between RecyclerView and ListView?
 RecyclerView was created as a ListView improvement, so yes, you can create an attached list with ListView control, but using RecyclerView is easier as it<br>
 
 Reuses cells while scrolling up/down - this is possible with implementing View Holder in the listView adapter, but it was an optional thing, while in the RecycleView it's the default way of writing adapter.
@@ -138,7 +138,7 @@ Example:
 `mRecyclerView.setLayoutManager(new GridLayoutManager(this, 2));`<br>
 Animates common list actions - Animations are decoupled and delegated to ItemAnimator.<br>
 
-**What is RecyclerView?**
+# What is RecyclerView?
 
 * The RecyclerView widget is a more advanced and flexible version of ListView.
 
@@ -156,7 +156,7 @@ Animates common list actions - Animations are decoupled and delegated to ItemAni
 * ListView supports only simple linear list view with vertical scrolling. Whereas RecyclerView supports three types of lists using RecyclerView.LayoutManager. 1) StaggeredGridLayoutManager 2) GridLayoutManager, 3) LinearLayoutManager. I will give you brief introduction about all these 3 lists later.<br>
 * ListView gives you an option to add divider using dividerHeight parameter whereas RecyclerView enable you to customize divider (spacing) between two element<br>
 
-**Name 4 ways Android allows you to store data?** <br>
+# Name 4 ways Android allows you to store data?
  Any of the following 5 possible options are acceptable:
 * SharedPreferences
 * Internal Storage
@@ -164,7 +164,7 @@ Animates common list actions - Animations are decoupled and delegated to ItemAni
 * SQLite Database
 * Network connection
 
-**What items or folders are important in every Android project?**<br>
+# What items or folders are important in every Android project?
 Answer: The developer should name at least 4 of these 6 items below, as these are essential within each Android project:
 * AndroidManifest.xml
 * build.xml
@@ -173,12 +173,12 @@ Answer: The developer should name at least 4 of these 6 items below, as these ar
 * res/
 * assets/
 
-**What are containers?**<br>
+# What are containers?
 Containers hold objects and widgets together, depending on which items are needed and in what arrangement they need to be in. Containers may hold labels, fields, buttons, or even child containers, as examples.
 
 **What is AIDL?**
 
-**What information do you need before you begin coding an Android app for a client?**
+# What information do you need before you begin coding an Android app for a client?
 You want to find out that this person will seek to truly understand what you are trying to accomplish with your app, and the functionality. The following items are good to hear:
 
 * Objective statement or purpose of the app for the app publisher
@@ -187,7 +187,7 @@ You want to find out that this person will seek to truly understand what you are
 * Wireframes
 * Artwork; The best developers will say they require the artwork to be completed before development. This avoids delays, and helps the developer understand the look, feel and branding you are trying to achieve .
 
-**What is Service?**<br>
+# What is Service?
 * A service is a component which runs in the background without direct interaction with the user
 * service has no user interface, it is not bound to the lifecycle of an activity.
 * Services are used for repetitive and potentially long running operations, i.e., Internet downloads, checking for new data, data processing, updating content providers and the like.<br>
@@ -197,10 +197,10 @@ A service is started when an application component, such as an activity, starts 
 2. Bound-
 A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, get results, and even do so across processes with interprocess communication (IPC).<br>
 
-**Difference between Service and IntentService?** <br>
+# Difference between Service and IntentService?
 * https://stackoverflow.com/questions/15524280/service-vs-intentservice<br>
 
-**Differenet Type of Services?**<br>
+# Different Type of Services?
 These are the three different types of services:<br>
 **1. Foreground** <br>
 A foreground service performs some operation that is noticeable to the user. For example, an audio app would use a foreground service to play an audio track. Foreground services must display a status bar icon. Foreground services continue running even when the user isn't interacting with the app.<br>
@@ -211,21 +211,21 @@ Note: If your app targets API level 26 or higher, the system imposes restriction
 **3. Bound** <br>
 A service is bound when an application component binds to it by calling bindService(). A bound service offers a client-server interface that allows components to interact with the service, send requests, receive results, and even do so across processes with interprocess communication (IPC). A bound service runs only as long as another application component is bound to it. Multiple components can bind to the service at once, but when all of them unbind, the service is destroyed<br>
 
-How to start service after reboot device in Android?
+# How to start service again after reboot device in Android?
 You can use broadcast receiver to restart service,
 `<action android:name="android.intent.action.BOOT_COMPLETED" />`
 BOOT_COMPLETED event we can use to identify system is booted which calls broadcast receiver and broadcast receiver will startservice again.
 
-**LifeCycle Of Service?**<br>
+# LifeCycle Of Service?
 ![](https://www.tutorialspoint.com/android/images/services.jpg)<br>
 
-**What is BroadCast Reciever?**
+# What is BroadCast Reciever?
 * Broadcast Receivers simply respond to broadcast messages from other applications or from the system itself. These messages are sometime called events or intents
 **to make BroadcastReceiver works for the system broadcasted intents** −
 * Creating the Broadcast Receiver.
 * Registering Broadcast Receiver
 
-**Creating the Broadcast Receiver**
+# Creating the Broadcast Receiver
 * A broadcast receiver is implemented as a subclass of BroadcastReceiver class and overriding the onReceive() method where each message is received as a Intent object parameter.
 
 `public class MyReceiver extends BroadcastReceiver 
@@ -235,7 +235,8 @@ BOOT_COMPLETED event we can use to identify system is booted which calls broadca
       `Toast.makeText(context, "Intent Detected.", Toast.LENGTH_LONG).show();`<br>
    `}`<br>
 `}`<br>
-**Registering Broadcast Receiver**<br>
+
+# Registering Broadcast Receiver
 An application listens for specific broadcast intents by registering a broadcast receiver in AndroidManifest.xml file.<br>
 `<application`
    `android:icon="@drawable/ic_launcher"`
@@ -250,10 +251,11 @@ An application listens for specific broadcast intents by registering a broadcast
    
    `</receiver>`
 `</application>`<br>
-**Few More Questions on BroadCast Reciever?**<br>
+
+# Few More Questions on BroadCast Reciever?
 http://skillgun.com/android/receivers/interview-questions-and-answers/paper/30<br>
 
-**What is Content Provider?**<br>
+# What is Content Provider?
 * A content provider component supplies data from one application to others on request. Such requests are handled by the methods of the ContentResolver class. 
 * A content provider can use different ways to store its data and the data can be stored in a database, in files, or even over a network.<br>
 ![](https://www.tutorialspoint.com/android/images/content.jpg)
@@ -270,7 +272,7 @@ http://skillgun.com/android/receivers/interview-questions-and-answers/paper/30<b
 
 **getType()** This method returns the MIME type of the data at the given URI.
 
-**Android OS  Naughat Changes?**
+# Android OS  Naughat Changes?
 https://www.androidauthority.com/android-7-0-features-673002/
 * Multi-window Support
 * Notification Bar Toggles
@@ -286,7 +288,7 @@ https://www.androidauthority.com/android-7-0-features-673002/
 * File-based encryption
 * Emergency info <br>
 
-**What are the new features of oreo?**<br>
+# What are the new features of oreo?
 https://www.android.com/versions/oreo-8-0/<br>
 **AutoFill:**<br>
 With your permission, AutoFill remembers your logins to get you into your favourite apps at supersonic speed.
@@ -296,11 +298,11 @@ Allows you to see two apps at once. It's like having super strength and laser vi
 * Notification dots:<br>
 Press the notification dots to quickly see what's new, and easily clear them by swiping away.<br>
 
-* Android Instant Apps:<br>
+# Android Instant Apps:
 Teleport directly into new apps straight from your browser, no installation needed.<br>
 
 
-Activity LifeCycle?<br>
+# Activity LifeCycle?<br>
 ![](https://developer.android.com/guide/components/images/activity_lifecycle.png)<br>
    ** What is the difference between Activity and AppCompatActivity?**
 * AppCompatActivity provides native ActionBar support that is consistent across the application. Also it provides backward compatibility for other material design components till SDK version 7(ActionBar was natively available since SDK 11). Extending an Activity doesn’t provide any of these.<br>
@@ -331,7 +333,7 @@ Activity LifeCycle?<br>
 `intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);`<br>
 `startActivity(intent);`<br>
 
-**difference between FLAG_ACTIVITY_CLEAR_TASK and FLAG_ACTIVITY_CLEAR_TOP?**
+# difference between FLAG_ACTIVITY_CLEAR_TASK and FLAG_ACTIVITY_CLEAR_TOP?
 FLAG_ACTIVITY_CLEAR_TASK is used to clear all the activities from the task including any existing instances of the class invoked. The Activity launched by intent becomes the new root of the otherwise empty task list. This flag has to be used in conjunction with FLAG_ ACTIVITY_NEW_TASK.<br>
 
 FLAG_ACTIVITY_CLEAR_TOP on the other hand, if set and if an old instance of this Activity exists in the task list then barring that all the other activities are removed and that old activity becomes the root of the task list. Else if there’s no instance of that activity then a new instance of it is made the root of the task list. Using FLAG_ACTIVITY_NEW_TASK in conjunction is a good practice, though not necessary.<br>
@@ -344,7 +346,7 @@ FLAG_ACTIVITY_CLEAR_TOP on the other hand, if set and if an old instance of this
     `}` <br>
 * To disable the back button and preventing it from destroying the current activity and going back we have to remove the line super.onBackPressed();<br>
 
-**Fragment LifeCycle?**<br>
+# Fragment LifeCycle?
 ![](https://developer.android.com/images/fragment_lifecycle.png)<br>
 
 **getFragmentManager()**
@@ -366,7 +368,7 @@ Useful for the return button usage so the transaction can be rolled back. The pa
 
 Is an optional name for this back stack state, or null.
 
-**Types of Fragments?**
+# Types of Fragments?
 Basically fragments are divided as three stages as shown below.<br>
 
 * **Single frame fragments** − Single frame fragments are using for hand hold devices like mobiles, here we can show only one fragment as a view.<br>
