@@ -1,3 +1,6 @@
+# What is Volatile?
+https://dzone.com/articles/java-volatile-keyword-0
+
 # Serialization & Transient?
 Before understanding the transient keyword, one has to understand the concept of serialization. If the reader knows about serialization, please skip the first point.
 
