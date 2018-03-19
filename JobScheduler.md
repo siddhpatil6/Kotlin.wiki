@@ -1,5 +1,4 @@
-Intelligent Job-Scheduling
-Video - https://www.youtube.com/watch?v=XFN3MrnNhZA
+Video - https://www.youtube.com/watch?v=XFN3MrnNhZA <br>
 Modern apps can perform many of their tasks asynchronously, outside the direct flow of user interaction. Some examples of these asynchronous tasks are:<br>
 <br>
 * Updating network resources.
