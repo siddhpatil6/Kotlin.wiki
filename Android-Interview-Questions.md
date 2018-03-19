@@ -1,3 +1,66 @@
+# Serialization & Transient?
+Before understanding the transient keyword, one has to understand the concept of serialization. If the reader knows about serialization, please skip the first point.
+
+* **What is serialization?** <br>
+Serialization is the process of making the object's state persistent. That means the state of the object is converted into a stream of bytes and stored in a file. In the same way, we can use the deserialization to bring back the object's state from bytes. This is one of the important concepts in Java programming because serialization is mostly used in networking programming. The objects that need to be transmitted through the network have to be converted into bytes. For that purpose, every class or interface must implement the Serializable interface. It is a marker interface without any methods.
+
+* **Now what is the transient keyword and its purpose?** <br>
+By default, all of object's variables get converted into a persistent state. In some cases, you may want to avoid persisting some variables because you don't have the need to persist those variables. So you can declare those variables as transient. If the variable is declared as transient, then it will not be persisted. That is the main purpose of the transient keyword.
+
+I want to explain the above two points with the following example:
+package javabeat.samples;
+
+`import java.io.FileInputStream;` <br>
+`import java.io.FileOutputStream;`<br>
+`import java.io.IOException;`<br>
+`import java.io.ObjectInputStream;`<br>
+`import java.io.ObjectOutputStream;`<br>
+`import java.io.Serializable;`<br>
+
+`class NameStore implements Serializable{`<br>
+    `private String firstName;`<br>
+    `private transient String middleName;`<br>
+    `private String lastName;`<br>
+
+    `public NameStore (String fName, String mName, String lName){`
+        `this.firstName = fName;`
+        `this.middleName = mName;`
+        `this.lastName = lName;`
+    `}`
+
+    `public String toString(){`
+        `StringBuffer sb = new StringBuffer(40);`
+        `sb.append("First Name : ");`
+        `sb.append(this.firstName);`
+        `sb.append("Middle Name : ");`
+        `sb.append(this.middleName);`
+        `sb.append("Last Name : ");`
+        `sb.append(this.lastName);`
+        `return sb.toString();`
+    `}`
+`}`
+
+`public class TransientExample` <br>
+`{`<br>
+    `public static void main(String args[]) throws Exception` <br>
+     `{`<br>
+        `NameStore nameStore = new NameStore("Steve", "Middle","Jobs");`<br>
+
+        `ObjectOutputStream o = new ObjectOutputStream(new FileOutputStream("nameStore"));`
+
+        `o.writeObject(nameStore);`
+
+        `o.close();`
+
+        `ObjectInputStream in = new ObjectInputStream(new FileInputStream("nameStore"));`
+
+        `NameStore nameStore1 = (NameStore)in.readObject();`
+
+        `System.out.println(nameStore1);`
+
+    `}`
+`}`
+
 # Service Example<br>
 https://www.simplifiedcoding.net/android-service-example/
 # what is ServiceConnection and why to use?
