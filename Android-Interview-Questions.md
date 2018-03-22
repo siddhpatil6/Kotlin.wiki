@@ -1,5 +1,12 @@
+# Reason for OutOfMemory
+In order to prevent it, first we need to know the reasons of "Out of Memory" exception:
+* The biggest reason is memory leak i.e, Context leaking or can say Activity Leaking, a Service has the same problems as Activity in this regard.
+* You are doing the process that demands continuous memory and at a point, it goes beyond max memory limit of a process.
+* When you are dealing with large Bitmap and load all of them at runtime.
+
 # How to Handle OutOfMemory issue?
-https://www.youtube.com/watch?v=HY9aaXHx8yA
+https://www.youtube.com/watch?v=HY9aaXHx8yA<br>
+https://stackoverflow.com/questions/477572/strange-out-of-memory-issue-while-loading-an-image-to-a-bitmap-object <br>
 
 # what is JobScheduler and JobInfo?
 
