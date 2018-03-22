@@ -1,3 +1,6 @@
+# How to Handle OutOfMemory issue?
+https://www.youtube.com/watch?v=HY9aaXHx8yA
+
 # what is JobScheduler and JobInfo?
 
 # What is Volatile?
